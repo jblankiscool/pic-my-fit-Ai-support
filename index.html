@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PicMyFit AI — Support</title>
+  <meta name="description" content="PicMyFit AI Support — help with subscriptions, troubleshooting, and feedback." />
+
+  <style>
+    :root{
+      --bg:#06070a;
+      --card:rgba(255,255,255,.06);
+      --text:rgba(255,255,255,.92);
+      --muted:rgba(255,255,255,.68);
+      --border:rgba(255,255,255,.12);
+      --accent1:#ff8a5c;
+      --accent2:#ffcf67;
+      --radius:22px;
+      --max:980px;
+    }
+
+    *{box-sizing:border-box;}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+      color:var(--text);
+      background:
+        radial-gradient(900px 600px at 10% 10%, rgba(255,138,92,.18), transparent 60%),
+        radial-gradient(900px 600px at 90% 20%, rgba(255,207,103,.14), transparent 60%),
+        linear-gradient(180deg,#05060a,#070812);
+    }
+
+    .wrap{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:40px 20px 60px;
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      margin-bottom:28px;
+    }
+
+    .logo{
+      width:42px;
+      height:42px;
+      border-radius:14px;
+      background:linear-gradient(135deg,var(--accent1),var(--accent2));
+      box-shadow:0 16px 40px rgba(255,138,92,.25);
+    }
+
+    header h1{
+      font-size:22px;
+      margin:0;
+      letter-spacing:-.4px;
+    }
+
+    header span{
+      display:block;
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:28px;
+      box-shadow:0 18px 50px rgba(0,0,0,.35);
+      margin-bottom:20px;
+    }
+
+    h2{
+      font-size:18px;
+      margin:24px 0 10px;
+    }
+
+    h2:first-child{margin-top:0;}
+
+    p, li{
+      font-size:14px;
+      line-height:1.6;
+      color:var(--muted);
+    }
+
+    ul{ padding-left:18px; }
+
+    a{
+      color:#ffd9b0;
+      text-decoration:none;
+      border-bottom:1px solid rgba(255,217,176,.4);
+    }
+    a:hover{ color:#fff; }
+
+    .mini{
+      font-size:12px;
+      color:rgba(255,255,255,.55);
+    }
+
+    .pillrow{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:12px;
+    }
+    .pill{
+      display:inline-block;
+      padding:10px 14px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background:rgba(255,255,255,.04);
+      color:rgba(255,255,255,.88);
+      text-decoration:none;
+    }
+    .pill:hover{
+      background:rgba(255,255,255,.07);
+      border-color:rgba(255,255,255,.20);
+    }
+
+    footer{
+      margin-top:24px;
+      font-size:12px;
+      color:rgba(255,255,255,.55);
+      display:flex;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo"></div>
+      <div>
+        <h1>PicMyFit AI</h1>
+        <span>Support</span>
+      </div>
+    </header>
+
+    <div class="card">
+      <h2>Need help? We’ve got you.</h2>
+      <p>
+        If you’re experiencing issues, have feedback, or need help with your subscription,
+        contact us below.
+      </p>
+
+      <p>
+        <strong>Email support:</strong><br>
+        <a href="mailto:support@picmyfitai.com">support@picmyfitai.com</a><br>
+        <span class="mini">Response time: 24–48 hours</span>
+      </p>
+
+      <div class="pillrow">
+        <a class="pill" href="mailto:support@picmyfitai.com?subject=PicMyFit%20AI%20Support%20Request">Email Support</a>
+        <a class="pill" href="#billing">Billing</a>
+        <a class="pill" href="#troubleshooting">Troubleshooting</a>
+        <a class="pill" href="#legal">Legal</a>
+      </div>
+    </div>
+
+    <div class="card" id="troubleshooting">
+      <h2>Troubleshooting</h2>
+      <ul>
+        <li>Force close the app and reopen it</li>
+        <li>Switch Wi-Fi ↔ cellular and retry</li>
+        <li>Update iOS and update PicMyFit AI</li>
+        <li>If needed, reinstall the app and then use Restore Purchases</li>
+      </ul>
+    </div>
+
+    <div class="card" id="billing">
+      <h2>Subscription & Billing</h2>
+      <p>
+        Subscriptions are managed by Apple. For subscription changes or cancellations:
+        iOS Settings → Apple ID → Subscriptions → PicMyFit AI.
+      </p>
+      <ul>
+        <li><strong>Restore purchases:</strong> Use “Restore Purchases” in the app (if available) or email support.</li>
+        <li><strong>Charged but not unlocked:</strong> Email support with your device model, iOS version, and what happened.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Common Topics</h2>
+      <ul>
+        <li>Subscription & billing</li>
+        <li>Restore purchases</li>
+        <li>App not loading or crashing</li>
+        <li>Outfit generation issues</li>
+        <li>Feature requests & feedback</li>
+      </ul>
+    </div>
+
+    <div class="card" id="legal">
+      <h2>Legal</h2>
+      <p>Policies and terms for using PicMyFit AI:</p>
+      <ul>
+        <li>
+          <strong>Privacy Policy:</strong>
+          <a href="https://YOURUSERNAME.github.io/picmyfitai-privacy/" target="_blank" rel="noopener">
+            View Privacy Policy
+          </a>
+        </li>
+        <li>
+          <strong>Terms of Use:</strong>
+          <a href="https://YOURUSERNAME.github.io/picmyfitai-terms/" target="_blank" rel="noopener">
+            View Terms of Use
+          </a>
+        </li>
+      </ul>
+      <p class="mini">
+        Replace <strong>YOURUSERNAME</strong> with your GitHub username (or swap in your real URLs).
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>App Info</h2>
+      <ul>
+        <li><strong>App:</strong> PicMyFit AI</li>
+        <li><strong>Platform:</strong> iOS</li>
+        <li><strong>Version:</strong> v1.0</li>
+      </ul>
+    </div>
+
+    <footer>
+      <span>© <span id="year"></span> PicMyFit AI</span>
+      <span><a href="mailto:support@picmyfitai.com">support@picmyfitai.com</a></span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
